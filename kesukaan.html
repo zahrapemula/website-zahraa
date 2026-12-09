@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+    <body>
+        
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kesukaan - Website Pribadi Zahra</title>
+ 
+
+    <style>
+        /* ===== 1. PENGATURAN DASAR ===== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --cream: #fffaf5;
+            --pink: #ead1d5;
+            --brown: #765b52;
+            --dark: #40332f;
+            --lavender: #e9e3f2;
+        }
+
+        body {
+            font-family: Georgia, "Times New Roman", serif;
+            background-image: url(background.jpeg);
+            
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        
+        /* ===== 3. HERO SECTION ===== */
+        .hero {
+            padding: 65px 8% 55px;
+            text-align: center;
+        }
+
+        .eyebrow {
+            color: #a17a83;
+            letter-spacing: 3px;
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 76px);
+            font-weight: normal;
+            margin: 20px 0;
+            line-height: 1.1;
+        }
+
+
+        .hero h1 span {
+            color: #bd8795;
+            font-style: italic;
+        }
+
+
+        .hero p {
+            max-width: 450px;
+            margin: 0 auto;
+            line-height: 1.8;
+            color: var(--brown);
+            font-size: 15px;
+        }
+
+        .explore-btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 13px 25px;
+            background: var(--dark);
+            color: white;
+            border-radius: 30px;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            transition: 0.3s;
+        }
+
+        .explore-btn:hover {
+            background: #ac8f87;
+            transform: translateY(-3px);
+        }
+
+       
+        
+
+       
+
+        /* ===== 5. JUDUL GALERI ===== */
+        .gallery {
+            padding: 55px 0;
+            overflow: hidden;
+            scroll-margin-top: 20px;
+        }
+
+        .section-heading {
+            text-align: center;
+            padding: 0 20px;
+            margin-bottom: 35px;
+        }
+
+        .section-heading h2 {
+            font-size: clamp(28px, 4vw, 40px);
+            font-weight: normal;
+            margin: 12px 0;
+        }
+
+        .section-heading p {
+            font-size: 13px;
+            color: var(--brown);
+        }
+
+        /* ===== 6. MARQUEE DENGAN CSS ===== */
+        .marquee {
+            width: 100%;
+            overflow: hidden;
+            margin: 18px 0;
+        }
+
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            gap: 18px;
+            animation: move-left 35s linear infinite;
+        }
+
+        .marquee.reverse .marquee-track {
+            animation-name: move-right;
+            animation-duration: 42s;
+        }
+
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        .photo-card {
+            width: 210px;
+            flex-shrink: 0;
+            background: white;
+            padding: 9px 9px 15px;
+            box-shadow: 0 4px 18px #765b5210;
+            border: 1px solid #f1e8e1;
+        }
+
+        .photo-card img {
+            display: block;
+            width: 100%;
+            height: 145px;
+            object-fit: cover;
+        }
+
+        .photo-card h3 {
+            font-size: 16px;
+            font-weight: normal;
+            margin: 12px 3px 5px;
+        }
+
+        .photo-card p {
+            font-family: Arial, sans-serif;
+            font-size: 11px;
+            color: #927c73;
+            margin: 0 3px;
+        }
+
+        @keyframes move-left {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(-50%);
+            }
+        }
+
+        @keyframes move-right {
+            from {
+                transform: translateX(-50%);
+            }
+            to {
+                transform: translateX(0);
+            }
+        }
+
+        /* ===== 7. KATEGORI FAVORIT ===== */
+        .categories {
+            padding: 65px 8%;
+           
+            scroll-margin-top: 20px;
+        }
+
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .category-card {
+            background: var(--cream);
+            padding: 25px 12px;
+            text-align: center;
+            border-radius: 4px;
+            transition: 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            background: white;
+        }
+
+        .category-card .symbol {
+            font-size: 27px;
+        }
+
+        .category-card h3 {
+            font-size: 15px;
+            font-weight: normal;
+            margin-top: 12px;
+        }
+
+        /* ===== 8. QUOTE DAN FOOTER ===== */
+        .quote {
+            padding: 70px 20px;
+            text-align: center;
+        }
+
+        .quote h2 {
+            font-size: clamp(24px, 4vw, 36px);
+            font-weight: normal;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .quote p {
+            color: var(--brown);
+            font-size: 13px;
+        }
+
+        footer {
+            padding: 22px;
+            text-align: center;
+            border-top: 1px solid #eee3dc;
+            color: var(--brown);
+            font-size: 12px;
+        }
+
+
+        /* Tombol Navigasi Kembali */
+    .btn-kembali {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 11px 30px;
+      background: #212842;
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      font-size: 14px;
+      text-align: center;
+      transition: all 0.2s ease;
+      box-shadow: 0 5px 15px rgba(0, 123, 255, 0.2);
+    }
+
+    .btn-kembali:hover {
+      background: #212842;
+      transform: translateY(-2px);
+
+    }
+
+
+    .music-container {
+      background: rgba(68, 45, 29, 0.05);
+      padding: 12px;
+      border-radius: 15px;
+      margin-top: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-music {
+      background: #442d1d;
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 32px;
+      height: 32px;
+      cursor: pointer;
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .music-time {
+      font-size: 12px;
+      color: #442d1d;
+      font-weight: 600;
+      min-width: 30px;
+    }
+    .music-progress {
+      flex: 1;
+      accent-color: #442d1d;
+      cursor: pointer;
+    }
+
+        /* ===== 9. TAMPILAN HP ===== */
+        @media (max-width: 650px) {
+            nav {
+                padding: 18px 5%;
+            }
+
+            nav ul {
+                gap: 12px;
+                font-size: 12px;
+            }
+
+            .logo {
+                font-size: 16px;
+            }
+
+            .hero {
+                padding: 50px 5% 40px;
+            }
+
+            .intro-photos {
+                gap: 10px;
+            }
+
+            .intro-photos img {
+                width: 28%;
+                height: 125px;
+                border-width: 5px;
+            }
+
+            .photo-card {
+                width: 175px;
+            }
+
+            .photo-card img {
+                height: 125px;
+            }
+
+            .category-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Menghormati pengaturan pengurangan animasi */
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            .marquee-track {
+                animation: none;
+            }
+
+            .explore-btn,
+            .category-card {
+                transition: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+  
+    <!-- HERO SECTION -->
+    <header class="hero" id="home">
+        <div class="eyebrow">A little piece of me ♡</div>
+
+        <h1>Things That Make me <span>Feel Alives</span></h1>
+
+        <p> Hallo semuanyaa</p>
+        <p>
+            Welcome to my little world!
+            Halaman sekarang ini akan berisikan galeri foto 
+            tentang segala hal-hal favorit aku yang
+            membuat hidup menjadi terasa lebih menyenangkan!
+        </p>
+
+        <a href="#gallery" class="explore-btn">
+            Explore my world ↓
+        </a>
+
+        
+    </header>
+
+    <!-- GALERI FOTO BERGERAK -->
+    <section class="gallery" id="gallery">
+
+        <div class="section-heading">
+            <div class="eyebrow">Collected with love</div>
+            <h2>Slides  Of  My  Life </h2>
+        </div>
+
+        <!-- BARIS 1: BERGERAK KE KIRI -->
+        <div class="marquee">
+            <div class="marquee-track">
+
+
+                 <article class="photo-card">
+                    <img src="foto arin.jpeg" alt="arin">
+                    <h3>Longest bff</h3>
+        
+                </article>
+
+
+                <article class="photo-card">
+                    <img src="wis.jpeg" alt="wisuda">
+                    <h3>Friends </h3>
+                    <p>loves</p>
+                </article>
+
+               
+                <article class="photo-card">
+                    <img src="pppp.jpeg" alt="five person">
+                    <h3>Friends</h3>
+        
+                </article>
+
+                <article class="photo-card">
+                    <img src="fotbarsma.jpeg" alt="fotbar sma">
+                    <h3>Friends</h3>
+                  
+                </article>
+
+                
+                <article class="photo-card">
+                    <img src="fotbarsmp.jpeg" alt="fotbar smp">
+                    <h3>Friends</h3>
+                    <p>jhs</p>
+                  
+                </article>
+
+
+                 <article class="photo-card">
+                    <img src="fotbarsma2.jpeg" alt="fotbar sma">
+                     <h3>Friends</h3>
+                 </article>
+
+                   <article class="photo-card">
+                        <img src="fotbarsma3.jpeg" alt="fotosma">
+                         <h3>Friends</h3>
+                   </article>
+
+                     <article class="photo-card">
+                        <img src="fotozaza.jpeg" alt="zaza">
+                         <h3>Friends</h3>
+                     </article>
+
+                    <article class="photo-card">
+                        <img src="fotobibah.jpeg" alt="bibah">
+                         <h3>Friends</h3>
+                    </article>
+
+                      <article class="photo-card">
+                         <img src="fotoyuki.jpeg" alt="five person">
+                          <h3>Friends</h3>
+                      </article>
+
+                       <article class="photo-card">
+                             <img src="fotbarsma4.jpeg" alt="xforia">
+                              <h3>Friends</h3>
+                              <p>Xforia</p>
+                       </article>
+
+                         <article class="photo-card">
+                             <img src="baling.jpeg" alt="baling">
+                              <h3>Friends</h3>
+                              <p>baLing</p>
+                       </article>
+
+
+
+                <!-- Duplikasi untuk animasi berulang -->
+                
+                <div class="photo-card" aria-hidden="true">
+                     <img src="foto arin.jpeg" alt="arin">
+                    <h3>Friends</h3>
+                    <p>Longest bff</p>
+                 </div>
+
+                    <div class="photo-card" aria-hidden="true">
+                    <img src="wis.jpeg" alt="wisuda">
+                    <h3>Friends </h3>
+                    <p>loves</p>
+              </div>  
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="pppp.jpeg" alt="five person">
+                    <h3>Friends</h3>
+        
+                </div>
+
+                    <div class="photo-card" aria-hidden="true">
+                     <img src="fotbarsma.jpeg" alt="fotbar sma">
+                    <h3>Friends</h3>
+                </div>
+
+
+                <div class="photo-card" aria-hidden="true">
+                     <img src="fotbarsmp.jpeg" alt="fotbar smp">
+                    <h3>Friends</h3>
+                    <p>jhs</p>
+                </div>
+
+               
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="fotbarsma2.jpeg" alt="fotosma">
+                    <h3>Friends</h3>
+                    
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="fotbarsma3.jpeg" alt="yuki">
+                    <h3>Friends</h3>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="fotozaza.jpeg" alt="zaza">
+                    <h3>Friends</h3>
+                    
+                </div>
+
+                
+                <div class="photo-card" aria-hidden="true">
+                    <img src="fotobibah.jpeg" alt="bibah">
+                    <h3>Friends</h3>
+                </div>
+
+
+                <article class="photo-card">
+                    <img src="fotoyuki.jpeg" alt="five person">
+                    <h3>Friends</h3>
+        
+                </article>
+
+
+                  <div class="photo-card" aria-hidden="true">
+                    <img src="fotbarsma4.jpeg" alt="xforia">
+                    <h3>Friends</h3>
+                    <p>Xforia</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="baling.jpeg" alt="baling">
+                    <h3>Friends</h3>
+                    <p>baLing</p>
+                </div>
+
+
+
+            </div>
+        </div>
+
+
+        <!-- BARIS 2: BERGERAK KE KANAN -->
+        <div class="marquee reverse">
+            <div class="marquee-track">
+
+                <article class="photo-card">
+                    <img src="tulus.jpeg" alt="Tulus">
+                    <h3>Music ♡</h3>
+                    <p>Tulus</p>
+                </article>
+
+                <article class="photo-card">
+                    <img src="sal.jpeg" alt="Sal Priadi">
+                    <h3>Music</h3>
+                    <p>Sal Priadi</p>
+                </article>
+
+                <article class="photo-card">
+                    <img src="niki.jpeg" alt="niki">
+                    <h3>Music</h3>
+                    <p>Niki </p>
+                </article>
+
+                <article class="photo-card">
+                    <img src="roc.jpeg" alt="roc">
+                    <h3>Music</h3>
+                    <p>Rex Orange County</p>
+                </article>
+
+                <article class="photo-card">
+                    <img src="payted.jpeg" alt="Payung Teduh">
+                    <h3>Music</h3>
+                    <p>Payung Teduh</p>
+                </article>
+
+                <article class="photo-card">
+                      <img src="pamungkas.jpeg" alt="pamungkas">
+                    <h3>Music </h3>
+                    <p>pamungkas</p>
+                </article>
+ 
+                <article class="photo-card">
+                     <img src="sheila.jpeg" alt="sheila">
+                    <h3>Music</h3>
+                    <p>sheila</p>
+                </article>
+
+                 
+                <article class="photo-card">
+                     <img src="taylor.jpeg" alt="taylor">
+                    <h3>Music</h3>
+                    <p>Taylor Swift</p>
+                  </article>
+
+                 <article class="photo-card">
+                    <img src="adele.jpeg" alt="adele">
+                    <h3>Music</h3>
+                    <p>Adele</p>
+                </article>
+
+                 <article class="photo-card">
+                    <img src="adriana.jpeg" alt="adriana">
+                    <h3>Music</h3>
+                    <p>Adriana</p>
+                 </article>
+
+                 <article class="photo-card">
+                     <img src="barasuara.jpeg" alt="barasuara">
+                    <h3>Music</h3>
+                    <p>BaraSuara</p>
+                 </article>
+
+                  <article class="photo-card">
+                     <img src="noah.jpeg" alt="Noah">
+                    <h3>Music</h3>
+                    <p>Noah</p>
+                  </article>
+
+                  <article class="photo-card">
+                     <img src="charlie.jpeg" alt="charlie">
+                    <h3>Music</h3>
+                    <p>Charlie Puth</p>
+                  </article>
+
+                   <article class="photo-card">
+                     <img src="panasea.jpeg" alt="panasea">
+                    <h3>Music</h3>
+                    <p>Panasea</p>
+                   </article>
+
+                <article class="photo-card">
+                    <img src="hindia.jpeg" alt="Hindia">
+                    <h3>Music</h3>
+                    <p>Hindia</p>
+                 </article>
+
+                  <article class="photo-card">
+                     <img src="daniel.jpeg" alt="daniel">
+                    <h3>Music</h3>
+                    <p>Daniel Caesar</p>
+                  </article>
+
+                  <article class="photo-card">
+                    <img src="cortis.jpeg" alt="daniel">
+                    <h3>Music</h3>
+                    <p>Cortis</p>
+                  </article>
+
+
+
+
+                <!-- Duplikasi baris kedua -->
+
+               
+                <div class="photo-card" aria-hidden="true">
+                     <img src="tulus.jpeg" alt="Tulus">
+                    <h3>Music ♡</h3>
+                    <p>Tulus</p>
+                </div>
+
+              <div class="photo-card" aria-hidden="true">
+                     <img src="sal.jpeg" alt="Sal Priadi">
+                    <h3>Music</h3>
+                    <p>Sal Priadi</p>
+             </div>
+
+
+                  <div class="photo-card" aria-hidden="true">
+                     <img src="niki.jpeg" alt="niki">
+                    <h3>Music</h3>
+                    <p>Niki </p>
+                  </div>
+
+             <div class="photo-card" aria-hidden="true">
+                     <img src="roc.jpeg" alt="roc">
+                    <h3>Music</h3>
+                    <p>Rex Orange County</p>
+              </div>
+
+                 <div class="photo-card" aria-hidden="true">
+                     <img src="payted.jpeg" alt="Payung Teduh">
+                    <h3>Music</h3>
+                    <p>Payung Teduh</p>
+                 </div>
+
+                  
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="pamungkas.jpeg" alt="pamungkas">
+                    <h3>Music </h3>
+                    <p>pamungkas</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="sheila.jpeg" alt="sheila">
+                    <h3>Music</h3>
+                    <p>sheila</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="taylor.jpeg" alt="taylor">
+                    <h3>Music</h3>
+                    <p>Taylor Swift</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="adele.jpeg" alt="adele">
+                    <h3>Music</h3>
+                    <p>Adele</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="adriana.jpeg" alt="adriana">
+                    <h3>Music</h3>
+                    <p>Adriana</p>
+                </div>
+
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="barasuara.jpeg" alt="barasuara">
+                    <h3>Music</h3>
+                    <p>BaraSuara</p>
+                </div>
+
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="noah.jpeg" alt="Noah">
+                    <h3>Music</h3>
+                    <p>Noah</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="charlie.jpeg" alt="charlie">
+                    <h3>Music</h3>
+                    <p>Charlie Puth</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="panasea.jpeg" alt="panasea">
+                    <h3>Music</h3>
+                    <p>Panasea</p>
+                </div>
+
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="hindia.jpeg" alt="Hindia">
+                    <h3>Music</h3>
+                    <p>Hindia</p>
+                </div>
+
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="daniel.jpeg" alt="daniel">
+                    <h3>Music</h3>
+                    <p>Daniel Caesar</p>
+                </div>
+
+                  <div class="photo-card" aria-hidden="true">
+                    <img src="cortis.jpeg" alt="daniel">
+                    <h3>Music</h3>
+                    <p>Cortis</p>
+                </div
+
+  
+              
+                  </div>
+        </div>
+        </div>
+
+        <!-- BARIS 3: BERGERAK KE KIRI -->
+        <div class="marquee">
+            <div class="marquee-track">
+
+                <article class="photo-card">
+                    <img src="twenty.jpeg" alt="2521">
+                    <h3>Kdrama</h3>
+                    <p>Twenty Five Twenty One</p>
+                </article>
+
+                <article class="photo-card">
+                    <img src="1988.jpeg" alt="1988">
+                    <h3>Kdrama</h3>
+                    <p>Replay 1988</p>
+                </article>
+
+                <article class="photo-card">
+                    <img src="even.jpeg" alt="even">
+                    <h3>Kdrama</h3>
+                    <p>Even If This Love Disappear Tonight</p>
+                </article>
+
+                  <article class="photo-card">
+                    <img src="sore.jpeg" alt="sore">
+                    <h3>Movie</h3>
+                    <p>Sore Istri Masa Depan</p>
+                  </article>
+
+                   <article class="photo-card">
+                     <img src="how.jpeg" alt="how">
+                    <h3>Movie</h3>
+                    <p>How To Make Billions Before Grandma Dies</p>
+                   </article>
+
+                <article class="photo-card">
+                     <img src="miracle.jpeg" alt="miracle">
+                    <h3>Movie</h3>
+                    <p>Miracle In Cell </p>
+                 </article>
+
+                <article class="photo-card">
+                    <img src="kapal.jpg" alt="kapal">
+                    <h3>Movie</h3>
+                    <p>Tenggelamnya Kapal Van Der Wijck </p>
+                </article>
+
+
+                  <article class="photo-card">
+                    <img src="baim.jpeg" alt="baim">
+                    <h3>loves</h3>
+                    <p>Baim</p>
+                  </article>
+
+                  <article class="photo-card">
+                     <img src="zuka.jpeg" alt="zuka">
+                    <h3>loves</h3>
+                    <p>Zuka</p>
+                  </article>
+
+                  <article class="photo-card">
+                     <img src="zukabaim.jpeg" alt="baim dan zuka">
+                    <h3>loves</h3>
+                    <p>Baim & Zuka</p>
+                  </article>
+
+                    <article class="photo-card">
+                    <img src="malleq2.jpeg" alt="maleeq">
+                    <h3>loves</h3>
+                    <p>Maleeq</p>
+                    </article>
+
+                      <article class="photo-card">
+                         <img src="gambar3.jpeg" alt="gambar 3">
+                    <h3>Random</h3>
+                    <p></p>
+                      </article>
+
+
+                      <article class="photo-card">
+                          <img src="gambar2.jpeg" alt="gambar 2">
+                    <h3>Random</h3>
+                      </article>
+
+                      <article class="photo-card">
+                    <img src="gambar1.jpeg" alt="gambar 1">
+                    <h3>Random</h3>
+                    <p></p>
+                      </article>  
+
+                    <article class="photo-card">
+                       <img src="buku.jpeg" alt="perpus">
+                    <h3>Random</h3>
+                    </article>
+
+                      <article class="photo-card">
+                        <img src="buku2.jpeg" alt="perpus">
+                    <h3>Random</h3>
+                      </article>
+
+                       <article class="photo-card">
+                          <img src="perpus.jpeg" alt="perpus">
+                    <h3>Places</h3>
+                       </article>
+
+                          <article class="photo-card">
+                             <img src="gugur.jpeg" alt="perpus">
+                    <h3>Places</h3>
+                          </article>
+
+                            <article class="photo-card">
+                                 <img src="laut.jpeg" alt="laut">
+                    <h3>Places</h3>
+                            </article>
+
+                              <article class="photo-card">
+                                  <img src="ml.jpeg" alt="emel">
+                    <h3>Random</h3>
+                              </article>
+
+                               <article class="photo-card">
+                                 <img src="mythic.jpeg" alt="emel">
+                    <h3>Random</h3>
+                               </article>
+
+                     <article class="photo-card">
+                        <img src="anime.jpeg" alt="anime">
+                        <h3>Random</h3>
+                     </article>
+
+                       <article class="photo-card">
+                        <img src="anime2.jpeg" alt="anime">
+                        <h3>Random</h3>
+                     </article>
+
+                      <article class="photo-card">
+                         <img src="ramen.jpeg" alt="emel">
+                        <h3>Foodie</h3>
+                      </article>
+
+                       <article class="photo-card">
+                         <img src="makanan.jpeg" alt="makanan">
+                        <h3>Foodie</h3>
+                      </article>
+
+                       <article class="photo-card">
+                         <img src="sushi.jpeg" alt="makanan">
+                        <h3>Foodie</h3>
+                      </article>
+
+                       <article class="photo-card">
+                         <img src="pancake.jpeg" alt="makanan">
+                        <h3>Foodie</h3>
+                      </article>
+
+
+
+
+
+
+                <!-- Duplikasi baris ketiga -->
+                <div class="photo-card" aria-hidden="true">
+                    <img src="twenty.jpeg" alt="2521">
+                    <h3>Kdrama</h3>
+                    <p>Twenty Five Twenty One</p>
+                </div>
+
+                 <div class="photo-card" aria-hidden="true">
+                     <img src="1988.jpeg" alt="1988">
+                    <h3>Kdrama</h3>
+                    <p>Replay 1988</p>
+                 </div>
+
+                   <div class="photo-card" aria-hidden="true">
+                        <img src="even.jpeg" alt="even">
+                    <h3>Kdrama</h3>
+                    <p>Even If This Love Disappear Tonight</p>
+                   </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="sore.jpeg" alt="sore">
+                    <h3>Movie</h3>
+                    <p>Sore Istri Masa Depan</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="how.jpeg" alt="how">
+                    <h3>Movie</h3>
+                    <p>How To Make Billions Before Grandma Dies</p>
+                </div>
+
+              <div class="photo-card" aria-hidden="true">
+                    <img src="miracle.jpeg" alt="miracle">
+                    <h3>Movie</h3>
+                    <p>Miracle In Cell </p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                     <img src="kapal.jpg" alt="kapae">
+                    <h3>Movie</h3>
+                    <p>Tenggelamnya Kapal Van Der Wijck</p>
+
+                </div>
+
+                
+                <div class="photo-card" aria-hidden="true">
+                    <img src="baim.jpeg" alt="baim">
+                    <h3>loves</h3>
+                    <p>Baim</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="zuka.jpeg" alt="zuka">
+                    <h3>loves</h3>
+                    <p>Zuka</p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="zukabaim.jpeg" alt="baim dan zuka">
+                    <h3>loves</h3>
+                    <p>Baim & Zuka</p>
+                </div>
+
+                 <div class="photo-card" aria-hidden="true">
+                    <img src="malleq2.jpeg" alt="maleeq">
+                    <h3>loves</h3>
+                    <p>Maleeq</p>
+                </div>
+
+
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="gambar3.jpeg" alt="gambar 3">
+                    <h3>Random</h3>
+                    <p></p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="gambar2.jpeg" alt="gambar 2">
+                    <h3>Random</h3>
+                    <p></p>
+                </div>
+
+                <div class="photo-card" aria-hidden="true">
+                    <img src="gambar1.jpeg" alt="gambar 1">
+                    <h3>Random</h3>
+                    <p></p>
+                </div>
+
+              
+                 <div class="photo-card" aria-hidden="true">
+                    <img src="buku.jpeg" alt="perpus">
+                    <h3>Random</h3>
+                    <p></p>
+                </div>
+
+                 <div class="photo-card" aria-hidden="true">
+                    <img src="buku2.jpeg" alt="perpus">
+                    <h3>Random</h3>
+                    <p></p>
+                </div>
+
+
+                 <div class="photo-card" aria-hidden="true">
+                    <img src="perpus.jpeg" alt="perpus">
+                    <h3>Places</h3>
+                    <p></p>
+                </div>
+
+                 <div class="photo-card" aria-hidden="true">
+                    <img src="gugur.jpeg" alt="perpus">
+                    <h3>Places</h3>
+                    <p></p>
+                </div>
+
+                 <div class="photo-card" aria-hidden="true">
+                    <img src="laut.jpeg" alt="laut">
+                    <h3>Places</h3>
+                    <p></p>
+                </div>
+
+                 <div class="photo-card" aria-hidden="true">
+                    <img src="ml.jpeg" alt="emel">
+                    <h3>Random</h3>
+                    <p></p>
+                    </div>
+
+                   <div class="photo-card" aria-hidden="true">
+                    <img src="mythic.jpeg" alt="emel">
+                    <h3>Random</h3>
+                </div>
+
+                   <div class="photo-card" aria-hidden="true">
+                     <img src="anime.jpeg" alt="anime">
+                        <h3>Random</h3>
+                   </div>
+
+                    <div class="photo-card" aria-hidden="true">
+                             <img src="anime2.jpeg" alt="anime">
+                        <h3>Random</h3>
+                        </div>
+                        
+                        
+                      <div class="photo-card" aria-hidden="true">
+                        <img src="ramen.jpeg" alt="emel">
+                        <h3>Foodie</h3>
+                      </div> 
+
+
+                         <div class="photo-card" aria-hidden="true">
+                           <img src="makanan.jpeg" alt="makanan">
+                        <h3>Foodie</h3>
+                    </div>
+
+
+                      <div class="photo-card" aria-hidden="true">
+                         <img src="sushi.jpeg" alt="makanan">
+                        <h3>Foodie</h3>
+                   </div>
+
+                    <div class="photo-card" aria-hidden="true">
+                         <img src="pancake.jpeg" alt="makanan">
+                        <h3>Foodie</h3>
+                   </div>
+
+                       
+
+                 
+
+
+                
+                
+                
+
+
+
+
+
+
+
+
+                
+
+            </div>
+        </div>
+    </section>
+
+    <!-- KATEGORI FAVORIT -->
+    <section class="categories" id="categories">
+        <div class="section-heading">
+            <div class="eyebrow">A few parts of my world</div>
+            <h2>Things About Me</h2>
+            <p>A little list of things I enjoy.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <a class="category-card" href="#gallery">
+                <div class="symbol">♫</div>
+                <h3>Music</h3>
+            </a>
+
+            <a class="category-card" href="#gallery">
+                <div class="symbol">♡</div>
+                <h3>Food</h3>
+            </a>
+
+            <a class="category-card" href="#gallery">
+                <div class="symbol">✿</div>
+                <h3>Places</h3>
+            </a>
+
+            <a class="category-card" href="#gallery">
+                <div class="symbol">🎬</div>
+                <h3>Movies</h3>
+            </a>
+
+            <a class="category-card" href="#gallery">
+                <div class="symbol">✎</div>
+                <h3>Hobbies</h3>
+            </a>
+
+            <a class="category-card" href="#gallery">
+                <div class="symbol">☁</div>
+                <h3>Memories</h3>
+            </a>
+
+            <a class="category-card" href="#gallery">
+                <div class="symbol">♡</div>
+                <h3>My People</h3>
+            </a>
+
+            <a class="category-card" href="#gallery">
+                <div class="symbol">✧</div>
+                <h3>Random Things</h3>
+            </a>
+
+        </div>
+
+        <div>
+        <!-- Tombol Aksi Kembali -->
+      <a href="beranda.html" class="btn-kembali" >Kembali ke Beranda</a>
+       <a href="kontak.html" class="btn-kembali" >Lanjutkan</a>
+
+    </div>
+  
+
+
+ 
+</html>

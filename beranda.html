@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id"> 
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, inital-scale=1.0">
+        <title>Website Pribadi Zahra</title>
+
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing:  border-box;
+                scroll-behavior: smooth;
+             }
+
+             :root {
+            --cream: #fffaf5;
+            --pink: #ead1d5;
+            --brown: #765b52;
+            --dark: #40332f;
+            --lavender: #e9e3f2;
+        }
+
+             body {
+                font-family: Arial, Helvetica, sans-serif;
+                list-style: 1.6;  
+                min-height: 100vh;
+                margin: 0;
+                display: flex;
+                flex-direction: column;
+                background-image: url(background.jpeg);
+
+            }
+
+
+
+            nav {
+                position: sticky;
+                top: 0;
+                z-index: 1000;
+                background: #fff;
+                padding: 15px 7%;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                box-shadow: 0 2px 10px rgba(0,0,0,0.08)
+            }
+
+            .menu {
+                display: flex;
+                gap: 25px;
+                list-style: none;
+            }
+
+            .menu a {
+                text-decoration: none;
+                color: #263238;
+            }
+
+
+            /* Import Font Serif & Sans-Serif */
+@import url('https://googleapis.com');
+
+/* Kotak Luar dengan Efek Kaca Blur */
+.glass-box {
+  background: rgba(255, 252, 248, 0.55);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  border-radius: 24px;
+  padding: 12px; /* Jarak untuk menciptakan efek bingkai ganda */
+  max-width: 500px;
+  width: 90%;
+  margin: auto;
+  box-shadow: 0 15px 35px rgba(74, 66, 56, 0.08);
+}
+
+/* Bingkai Garis Tipis di Bagian Dalam */
+.glass-box-inner {
+  border: 1px solid rgba(180, 168, 154, 0.35);
+  border-radius: 16px;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+/* Gaya Tulisan Judul */
+.welcome-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 46px;
+  font-weight: 600;
+  color: #362F27;
+  margin-bottom: 18px;
+  letter-spacing: 0.5px;
+}
+
+/* Gaya Tulisan Paragraf */
+.welcome-text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14.5px;
+  line-height: 1.75;
+  color: #4A4238;
+  margin-bottom: 28px;
+}
+
+/* Pengaturan Foto Profil */
+.profile-section {
+  display: inline-block;
+  text-decoration: none;
+  margin-bottom: 28px;
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+
+  /* 1. Bordir / Garis Tepi Putih Elegan */
+  border: 4px solid #c7a07a; 
+
+  /* 2. Efek Bayangan (Shadow) Lembut */
+  box-shadow: 0 8px 20px rgba(74, 66, 56, 0.22);
+
+  /* 3. Ubah Kursor Menjadi Ikon Tangan saat Mendekat */
+  cursor: pointer;
+
+  /* Animasi halus saat kursor diarahkan */
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Efek saat kursor berada di atas foto profil */
+.profile-pic:hover {
+  transform: scale(1.06); /* Foto sedikit membesar */
+  border-color:  #c7a07a; 
+  box-shadow: 0 12px 26px rgba(74, 66, 56, 0.32); /* Bayangan menebal */
+}
+
+.profile-section:hover .profile-pic {
+  transform: scale(1.06);
+}
+
+.profile-caption {
+  display: block;
+  margin-top: 10px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  color: #6E6357;
+}
+
+/* Kotak Pemutar Musik */
+.music-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 50px;
+  padding: 8px 18px;
+  max-width: 360px;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.music-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #4A4238;
+  white-space: nowrap;
+}
+
+/* Menyesuaikan Ukuran Pemutar Audio Bawaan Browser */
+.custom-audio {
+  height: 28px;
+  width: 210px;
+}
+           
+            /* Responsif untuk Layar HP */
+    @media (max-width: 600px) 
+    
+      {
+      nav {
+        justify-content: center;
+        padding: 20px;
+        gap: 20px;
+      }
+      .welcome-card {
+        padding: 36px 24px;
+      }
+      .welcome-card h1 {
+        font-size: 40px;
+      }
+
+    }
+
+                   
+        </style>
+</head>
+
+
+<body>
+
+   <nav> 
+        <ul class="menu">
+            <li><a href="beranda.html">Beranda</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="kesukaan.html">Kesukaan</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+
+ <!-- Kotak Utama (Frosted Glass Box) -->
+<div class="glass-box">
+  <!-- Bingkai Garis Tipis di Dalam Kotak -->
+  <div class="glass-box-inner">
+    
+    <!-- Judul & Paragraf -->
+    <h1 class="welcome-title">Selamat Datang</h1>
+    <p class="welcome-text">
+      Ini adalah website pribadi milik Zahra.<br>
+      Akan ada banyak hal tentangku yang akan kalian ketahui.<br>
+      Tekan profil di bawah ini untuk melanjutkan.
+    </p>
+
+   
+     <!-- FOTO PROFIL (Dipaksa naik ke lapisan layar paling atas agar bebas dari penghalang) -->
+  <!-- FOTO PROFIL -->
+<div style="position: relative; z-index: 999; display: block; margin: 0 auto 35px auto; width: 150px;">
+  <a href="tentang.html" style="display: inline-block; text-decoration: none; cursor: pointer;">
+    <img src="fotozahra.jpeg" alt="Foto Profil" class="profile-pic">
+  </a>
+</div>
+</div>
+</div>
+
+   
+  
+  
+          
+
+
+
+
+
+ 
+ 
+
+</body>
+
+</html>
+

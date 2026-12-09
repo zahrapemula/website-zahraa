@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, inital-scale=1.0">
+    <title>Tentang - Website Pribadi Zahra</title>
+    <style>
+
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 40px 20px;
+      background-image: url(background.jpeg);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+    }
+
+    :root {
+            --cream: #fffaf5;
+            --pink: #ead1d5;
+            --brown: #765b52;
+            --dark: #40332f;
+            --lavender: #e9e3f2;
+        }
+
+    .main-wrapper {
+      display: flex;
+      flex-direction: row;
+      gap: 30px;          
+      width: 100%;
+      max-width: 900px;   /* Sedikit diperlebar agar proporsi kotak kanan dan kiri seimbang */
+      align-items: stretch; /* Memaksa kedua card memiliki tinggi yang sama tinggi */
+    }
+
+
+    .card {
+      flex: 1; 
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 24px;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.05);
+      padding: 50px 40px; /* Ditambah padding atas-bawah agar card memanjang ke bawah */
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start; /* Membuat konten dimulai dari atas seperti gambar kedua */
+    }
+   
+   
+      .card-profile {
+      text-align: center;
+      justify-content: center; 
+      cursor: pointer; /* Mengubah kursor jadi tangan agar terlihat bisa diklik */
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card-profile:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    }
+   
+
+     
+
+         
+            
+    .avatar-img {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #c7a07a; 
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      margin: 0 auto 15px auto;
+      display: block;
+    }
+
+    .card h1 {
+      margin: 10px 0 5px 0;
+      font-size: 28px;
+      color: #442d1d; /* Diubah dari warna krem cerah bawaan agar teks username terbaca dengan kontras yang baik */
+    }
+
+    .card .sub-title {
+      margin: 0;
+      color: #442d1d;
+      font-weight: 600;
+      font-size: 14px;
+      letter-spacing: 1px;
+    }
+
+    /* CARD 2: Biodata List (Rata Kiri) */
+    .biodata-title {
+      font-size: 18px;
+      color: #442d1d;
+      margin-top: 0;
+      margin-bottom: 20px;
+      font-weight: 700;
+      text-align: left;
+      border-bottom: 2px solid rgba(94, 74, 8, 0.952);
+      padding-bottom: 8px;
+    }
+
+    /* Pengaturan jarak baris per item biodata */
+    .info-group {
+      margin-bottom: 24px;
+      text-align: left;
+    }
+
+
+     
+    .info-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #705844;
+      text-transform: uppercase;
+      margin-bottom: 3px;
+      letter-spacing: 0.5px;
+    }
+
+    .info-value {
+      font-size: 15px;
+      color: #442d1d;
+      font-weight: 500;
+    }
+
+    /* Tombol Navigasi Kembali */
+   .btn-kembali {
+      display: block;
+      margin-top: auto; /* Mendorong tombol otomatis ke posisi paling bawah */
+      padding: 13px 30px;
+      background: #1d2538;
+      color: white;
+      text-decoration: none;
+      border-radius: 25px;
+      font-weight: bold;
+      font-size: 14px;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+
+    .btn-kembali:hover {
+      background: #111622;
+      transform: translateY(-2px);
+    }
+    /* RESPONSIVE LAYOUT: Jika dibuka di HP, kotak otomatis menumpuk ke bawah agar tidak sempit */
+    @media (max-width: 768px) {
+      .main-wrapper {
+        flex-direction: column;
+      }
+    }
+
+    </style>
+</head>
+<body>
+
+  <div class="main-wrapper">
+    <!-- Kotak Kiri: Profil Muka -->
+    <div class="card card-profile">
+      <a href="kesukaan.html" class="profile-link" style="text-decoration: none; color: inherit; display: block;">
+      <img src="fotozahra.jpeg" alt="Foto Wajah Zaraa" class="avatar-img">
+      <h1>zaraa</h1>
+      <p class="sub-title">come get to know me better-!</p>
+      <p>(tekan profil untuk melanjutkan)</p>
+      </a>
+    </div>
+
+    <!-- Kotak Kanan: Informasi Biodata Lengkap -->
+    <div class="card">
+      <h2 class="biodata-title">About Me</h2>
+      
+      <div class="info-group">
+        <div class="info-label">Nama Lengkap</div>
+        <div class="info-value">Zahra Raudatul Jannah</div>
+      </div>
+
+      <div class="info-group">
+        <div class="info-label">Tempat, Tanggal Lahir</div>
+        <div class="info-value">Dumai, 22 Maret 2011</div>
+      </div>
+
+      <div class="info-group">
+        <div class="info-label">Alamat</div>
+        <div class="info-value">Jl. Jaya Indah Gg. Nurul Wahyu, Jaya Mukti</div>
+      </div>
+
+      <div class="info-group">
+        <div class="info-label">Sekolah</div>
+        <div class="info-value">SMAN 1 Dumai</div>
+      </div>
+
+      <div class="info-group">
+        <div class="info-label">Cita-Cita</div>
+        <div class="info-value">Dokter Spesialis</div>
+      </div>
+
+      <div class="info-group">
+        <div class="info-label">Minat & Hobi</div>
+        <div class="info-value">Bermain gitar, mendengarkan lagu, dan menggambar</div>
+      </div>
+
+      <!-- Tombol Kembali -->
+      <a href="beranda.html" class="btn-kembali">Kembali ke Beranda</a>
+    </div>
+  </div>
+
+</body>
+</html>
+
+
+ 
+
+</body>
+</html>
